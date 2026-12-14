@@ -2,6 +2,10 @@
 
 A Python script to migrate WhatsApp Business API templates from one account to another. This tool helps you transfer message templates between different WhatsApp Business Accounts (WABA) while maintaining data integrity and providing comprehensive validation.
 
+> **Use it from your AI agent:** this migrator is also available as an agent skill for Claude Code, Codex,
+> Cursor and other agents, with pagination, read-only field stripping and media-header warnings built in:
+> [WhatsApp Template Migrator on Agensi](https://www.agensi.io/skills/whatsapp-template-migrator).
+
 ## Features
 
 - 🔄 **Template Migration**: Copy templates from source to destination WABA
